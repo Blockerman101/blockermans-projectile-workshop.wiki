@@ -22,4 +22,4 @@ Here are the projectile args, in order:
      |               |                   | i.e., ProjState wont transition from ProjState.Inactive -> ProjState.Unsafe for <SaveDataTicks> ticks
 [15] | _TimeOfCall   | Number            | internal, set to null or exclude index!
 ```
-[View the ProjFX page here]().
+[View the ProjFX page here](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjFX).
