@@ -6,7 +6,8 @@ Here are the projectile args, in order:
 [1]  | ProjFX        | ProjFX            | a number 0 through 29 denoting what ProjFX to use.
 [2]  | Color         | (Color|Team)      | the color of effects or strings.
 [3]  | String        | String            | what string or TX to use, if ProjFX = ProjfX.String.
-[4]  | VisualRadius  | Number            | wont impact collision. Projectile Effects have their oversize normalized internally, so a VisualRadius = 3 will attempt to make a projectile with a radius of 3m regardless of the actual Proj Effect.
+[4]  | VisualRadius  | Number            | wont impact collision. Projectile Effects have their oversize normalized internally.
+     |               |                   | e.g., VisualRadius = 3 will attempt to make a projectile with a radius of 3m regardless of the actual Proj Effect.
      |               |                   | (roadhog scrap typically scales differently than firestrike, but BMPW fixes that)
 [5]  | VisibleTo     | (Player|Player[]) | 
 [6]  | FriendlyTo    | (Player|Player[]) | 
