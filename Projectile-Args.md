@@ -1,7 +1,7 @@
 Here are the projectile args, in order:
 ```
- idx |   arg name    |       type        | notes
--------------------------------------------------
+idx  | arg name      | type              | notes
+------------------------------------------------
 [0]  | _ProjID       | Number            | internal, set to null!
 [1]  | ProjFX        | ProjFX            | a number 0 through 29 denoting what ProjFX to use.
 [2]  | Color         | (Color|Team)      | the color of effects or strings.
