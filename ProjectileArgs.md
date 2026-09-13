@@ -16,4 +16,4 @@ idx  | arg name      | type              | notes
 [12] | Radius        | Number            | Size is universal/normalized, like in VisualRadius.
 [13] | Lifetime      | Number            | In seconds.
 [14] | SaveDataTicks | Number            | Save this projectiles ProjData for this number of ticks (capped internally at ~600). I.e., ProjState wont transition from ProjState.Inactive -> ProjState.Unsafe for <SaveDataTicks> ticks
-[15] | _TimeOfCall   | Number            | Internal, set this to null or exclude index!
+[15] | _TimeOfCall   | Number            | Internal, set this to null or exclude this index!
