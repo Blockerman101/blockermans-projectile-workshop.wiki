@@ -1,5 +1,5 @@
-Here is the ProjFX enum:
-```
+# ProjFX
+```cs
 enum ProjFX
 {
 //Projectile effects
@@ -40,3 +40,13 @@ enum ProjFX
 //No effect
 [29]    None
 }
+```
+# ProjState
+```cs
+```
+# ProjHitData
+```cs
+```
+# InternalProjData
+```cs
+```
