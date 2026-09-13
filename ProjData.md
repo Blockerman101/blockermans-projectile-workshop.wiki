@@ -1,4 +1,4 @@
-Proj Data contains all your projectiles' ...data. Currently (as of v1.0.0), here is the available data a projectile has:
+ProjData contains all your projectiles' ...data. Currently (as of v1.0.0), here is the available data a projectile has:
 name                 | type             | macro? | notes 
 |--------------------|------------------|--------|-
 ProjState            | [ProjState](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/Structs-and-Enums#projstate)        | n      | Goes from Active (1) -> Inactive (2) -> Unsafe (3), with 0 reserved for debugging (ProjState.NULL). ProjState.Inactive is the most important state, as it indicates when a projectile collided.
