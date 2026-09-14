@@ -1,3 +1,5 @@
 Blockerman's Projectile Workshop! Use BMPW to easily create projectiles that return hit position/player, alongside numerous QOL features and additional functionality!
 
-As of v1.0, BMPW uses 19 global variables and 3405 - 5532 elements (Why not one amount? Check [index.ostw]())
+As of v1.0.0, BMPW uses 19 global variables and 3405 - 5532 elements (Why not one amount? Check [index.ostw](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/index.ostw)).
+
+"How do I get started?" Go to [Be Quiet You Square and Tell Me How to Get Started](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/Be-Quiet-You-Square-and-Tell-Me-How-to-Get-Started)!
