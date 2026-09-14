@@ -18,7 +18,7 @@ After handling, you may want to remove the proj ID from your list, depending on 
 # In-Game Workshop
 ## Importing BMPW
 1. Get the most recent game code from workshop.codes.
-2. Copy all rules.
+2. Copy all rules. (or, all rules that start with "[BMPW]" as well as the "Initial Global" rule)
 3. Paste into your custom game mode. If you are on PC it may be easier to import if you edit the variable indices so they are not conflicting with your own.
 
 ## Making and Storing a Projectile
