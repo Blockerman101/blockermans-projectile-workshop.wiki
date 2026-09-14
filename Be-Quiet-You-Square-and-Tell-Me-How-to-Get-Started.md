@@ -37,7 +37,7 @@ To check if a projectile is inactive, do the following (check the projectile's [
 
 <img width="729" height="120" alt="image" src="https://github.com/user-attachments/assets/82e52e16-7293-446e-a0ec-5583a7aba531" />
 
-Then you can, for example, freeze the hit player using `Global.projData_Hit`/[ProjData.Hit](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjData):
+Then you can, for example, freeze the hit player using `Global.projData_Hit` / [ProjData.Hit](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjData):
 
 <img width="735" height="110" alt="image" src="https://github.com/user-attachments/assets/77f1f92d-7457-4ee8-be69-81d87b0187e6" />
 
