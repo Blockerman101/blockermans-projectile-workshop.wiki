@@ -8,7 +8,19 @@
 2. Call `CreateCustomProjectile(<yourProjArgsHere>);`. Feel free to implement `<yourProjArgsHere>.CommonPatches()` instead, which fixes some things such as gimbal locking.
 3. Store `lastProjID` somewhere.
 
+## Handling Projectiles
+There are several ways to handle projectiles depending on the situation, but the most common is going to be checking if `ProjData.Get(<yourProjIDHere>).ProjState == ProjState.Inactive`. 
+
+Then, you'll likely want to reference `ProjData.Get(<yourProjIDHere>).Hit.{Player, Position, Time}` to handle the projectile.
+
+After handling, you may want to remove the proj ID from your list, depending on your system.
+
 # In-Game Workshop
+## Importing BMPW
+1. Get the most recent game code from workshop.codes.
+2. Copy all rules.
+3. Paste into your custom game mode. If you are on PC it may be easier to import if you edit the variable indices so they are not conflicting with your own.
+
 ## Making and Storing a Projectile
 1. Set `Global.projArgs` according to [ProjArgs](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjArgs).
 2. `Call Subroutine(CreateCustomProjectile);`
@@ -20,3 +32,15 @@ In-Game, it looks like the following:
 
 > Note the `... <= -89.8` and `... >= 89.8` checks to fix gimbal locking, done by default with `ProjArgs.CommonPatches()`
 
+## Handling Projectiles
+To check if a projectile is inactive, do the following (check the projectile's [ProjState](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/Structs-and-Enums#projstate)):
+
+<img width="729" height="120" alt="image" src="https://github.com/user-attachments/assets/82e52e16-7293-446e-a0ec-5583a7aba531" />
+
+Then you can, for example, freeze the hit player using `Global.projData_Hit`/[ProjData.Hit](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjData):
+
+<img width="735" height="110" alt="image" src="https://github.com/user-attachments/assets/77f1f92d-7457-4ee8-be69-81d87b0187e6" />
+
+Finally, you will likely want to remove the ID from your list, or set your stored ID to 0:
+
+<img width="733" height="58" alt="image" src="https://github.com/user-attachments/assets/a92cf1a8-cf91-4b9b-b623-e0809da13e98" />
