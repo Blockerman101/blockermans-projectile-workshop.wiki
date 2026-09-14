@@ -38,6 +38,8 @@ single struct InternalProjData
 }
 ```
 # Enums
+Enums compile to the workshop as a number corresponding the index of the current element, unless denoted otherwise with an `=`.
+
 ## ProjFX
 ```cs
 enum ProjFX
@@ -85,9 +87,9 @@ enum ProjFX
 ```cs
 enum ProjState
 {
-    NULL, //Debugging
-    Active, //Projectile is processing
-    Inactive, //Projectile was spawned, then was destroyed
-    Unsafe //The projectile ID is able to be overridden and thus have its current data destroyed
+    NULL, //[0], Debugging
+    Active, //[1], Projectile is processing
+    Inactive, //[2], Projectile was spawned, then was destroyed
+    Unsafe //[3], The projectile ID is able to be overridden and thus have its current data destroyed
 }
 ```
