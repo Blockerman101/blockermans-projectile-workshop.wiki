@@ -1,3 +1,10 @@
+# GOLDEN RULES
+1. Don't mess with variables that start with an underscore, `_`. They are internal and not meant for the user.
+2. Do not write to projData, it's read-only.
+
+
+
+
 # OSTW
 ## Importing BMPW
 1. Download the latest BMPW.zip from [releases](https://github.com/Blockerman101/blockermans-projectile-workshop/releases/).
@@ -14,6 +21,9 @@ There are several ways to handle projectiles depending on the situation, but the
 Then, you'll likely want to reference `ProjData.Get(<yourProjIDHere>).Hit.{Player, Position, Time}` to handle the projectile.
 
 After handling, you may want to remove the proj ID from your list, depending on your system.
+
+
+
 
 # In-Game Workshop
 ## Importing BMPW
