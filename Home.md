@@ -2,6 +2,6 @@ Blockerman's Projectile Workshop! Use BMPW to easily create projectiles that ret
 
 As of v1.0.0, BMPW uses 19 global variables and 3405 - 5532 elements (Why not one amount? Check [index.ostw](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/index.ostw)).
 
-It's recommended that you check out the examples under [project/Examples](https://github.com/Blockerman101/blockermans-projectile-workshop/tree/main/project/Examples) to familiarize yourself with the tool and its syntax.
+It's recommended that you check out the examples under [project/Examples](https://github.com/Blockerman101/blockermans-projectile-workshop/tree/main/project/Examples) to familiarize yourself with the tool and its syntax. Start with the simplest case, [one active proj & one proj type](https://github.com/Blockerman101/blockermans-projectile-workshop/blob/main/project/Examples/one-active-one-type.ostw)
 
 "How do I get started?" Go to [Be Quiet You Square and Tell Me How to Get Started](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/Be-Quiet-You-Square-and-Tell-Me-How-to-Get-Started)!
