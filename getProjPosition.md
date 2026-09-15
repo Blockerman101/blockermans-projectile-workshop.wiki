@@ -4,4 +4,4 @@ An optional file in index.ostw which adds a subroutine (GetProjPosition) to get 
 
 > then use Global.myProjPosition to do things
 
-Mainly useful for console users.
+Mainly useful for console users, since manually calculating position is a pain.
