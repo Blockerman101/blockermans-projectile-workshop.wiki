@@ -1,6 +1,7 @@
 # GOLDEN RULES
 1. Don't mess with variables that start with an underscore, `_`. They are internal and not meant for the user.
 2. Do not write to projData, it's read-only.
+3. As of v1.0, a projectile's position is not continually stored. ProjData.Position() is a macro, not a field.
 
 
 
