@@ -12,7 +12,7 @@
 
 ## Making and Storing a Projectile
 1. Make a data structure with type `ProjArgs`, and fill out the fields. If you're unsure what to put, try filling out the args with `..ProjArgs.Default()`.
-2. Call `CreateCustomProjectile(<yourProjArgsHere>);`. Feel free to implement `<yourProjArgsHere>.CommonPatches()` instead, which fixes some things such as gimbal locking.
+2. Call `CreateCustomProjectile(<yourProjArgsHere>);`. Feel free to implement `CreateCustomProjectile(<yourProjArgsHere>.CommonPatches())` instead, which fixes some things such as gimbal locking.
 3. Store `lastProjID` somewhere.
 
 ## Handling Projectiles
