@@ -1,5 +1,5 @@
 # Notes
-This is an incomplete list. For the full list, check out [structs.del](https://github.com/Blockerman101/blockermans-projectile-workshop/blob/main/project/BMPW/code/structs.del) in the code
+This is an incomplete list, only containing what should be relevant for you, the user. For the full list, check out [structs.del](https://github.com/Blockerman101/blockermans-projectile-workshop/blob/main/project/BMPW/code/structs.del) in the code.
 # Structs
 ## ProjHitData
 ```cs
