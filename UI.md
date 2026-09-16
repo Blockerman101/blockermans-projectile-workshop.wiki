@@ -7,3 +7,5 @@ Want to start off with pre-set ProjArgs? Paste them in this rule, such that `Eve
 <img width="1656" alt="image" src="https://github.com/user-attachments/assets/abdce308-4bf8-4a38-ac7e-b940f335228c" />
 
 > Second action is my pre-set ProjArgs.
+
+Yes it's laggy (as of v1.0), no I don't care rn because you can still use it for its intended purpose of trying out changes to ProjArgs live.
