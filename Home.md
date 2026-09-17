@@ -21,8 +21,8 @@ Normalized Projectile Size                               | ❌ | ✅
 Compatible With Effects                                  | ❌ | ✅
 Live-Updating UI Game Mode                               | ❌ | ✅
 Ability To Structure ProjArg Types (OSTW)                | ❌ | ✅
-Which Is More Performant?                                | ✅ | ❌
-Which Has More Accurate Player Collision?                | ✅ | ❌
 Responds To Projectile Eaters                            | ✅ | ❌
 Headshot Detection                                       | ✅ | ❌
+Which Is More Performant?                                | ✅ | ❌
+Which Has More Accurate Player Collision?                | ✅ | ❌
 "Player Left Game" Bug                                   | ✅ | ❌
