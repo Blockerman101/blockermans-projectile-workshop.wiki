@@ -23,6 +23,9 @@ Live-Updating UI Game Mode                               | ❌ | ✅
 Ability To Structure ProjArg Types (OSTW)                | ❌ | ✅
 Responds To Projectile Eaters                            | ✅ | ❌
 Headshot Detection                                       | ✅ | ❌
+Homing Support                                           | ✅ | ❌
+Ricochet Support                                         | ✅ | ❌
+Piercing Support                                         | ❌ | ❌
 Which Is More Performant?                                | ✅ | ❌
 Which Has More Accurate Player Collision?                | ✅ | ❌
 "Player Left Game" Bug                                   | ✅ | ❌
