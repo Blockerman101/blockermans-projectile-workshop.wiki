@@ -9,3 +9,20 @@ It's recommended that you check out the examples under [project/Examples](https:
 Want a list of all the things you can INPUT into a projectile? Go to [ProjArgs](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjArgs)!
 
 Want a list of all the things you can OUTPUT from a projectile? Go to [ProjData](https://github.com/Blockerman101/blockermans-projectile-workshop/wiki/ProjData)!
+
+<br>
+As of v1.0:
+
+|                                                        | Normal Projectiles | Custom Projectiles (BMPW)
+---------------------------------------------------------|--------------------|--------------------------
+Returns Hit Data (Player, Position, etc.)                | ❌ | ✅
+Compatible With TX/Strings                               | ❌ | ✅
+Normalized Projectile Size                               | ❌ | ✅
+Compatible With Effects                                  | ❌ | ✅
+Live-Updating UI Game Mode                               | ❌ | ✅
+Ability To Structure ProjArg Types (OSTW)                | ❌ | ✅
+Which Is More Performant?                                | ✅ | ❌
+Which Has More Accurate Player Collision?                | ✅ | ❌
+Responds To Projectile Eaters                            | ✅ | ❌
+Headshot Detection                                       | ✅ | ❌
+"Player Left Game" Bug                                   | ✅ | ❌
