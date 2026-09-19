@@ -28,4 +28,4 @@ Ricochet Support                                         | ✅ | ❌
 Piercing Support                                         | ❌ | ❌
 Which Is More Performant?                                | ✅ | ❌
 Which Has More Accurate Player Collision?                | ✅ | ❌
-"Player Left Game" Bug                                   | ✅ | ❌
+Fixes "Player Left Game" Bug                             | ❌ | ✅
